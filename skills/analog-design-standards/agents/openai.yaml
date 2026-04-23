@@ -1,0 +1,4 @@
+interface:
+  display_name: 'Analog Design Standards'
+  short_description: 'AURORA and FROST standards for AI-built apps'
+  default_prompt: 'Use $analog-design-standards to design a polished app screen with the right Analog Foundation, AURORA, or FROST guidance.'
