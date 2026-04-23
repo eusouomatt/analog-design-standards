@@ -3,6 +3,12 @@
 Portable design standards for building polished, accessible, product-first apps
 with AI agents or by hand.
 
+Analog Design Standards is created by Analog HQ, the team behind
+https://analoghq.ai.
+
+Portable standards for teams who care about precision, clarity, and shipping
+real product interfaces.
+
 Analog Design Standards has three layers:
 
 ```text

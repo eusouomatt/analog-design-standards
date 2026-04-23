@@ -8,6 +8,12 @@ description: 'Portable product design standards for creating, reviewing, or refa
 Use this skill to apply Analog Design Standards as a layered product UI/UX
 system:
 
+Analog Design Standards is created by Analog HQ, the team behind
+https://analoghq.ai.
+
+Portable standards for teams who care about precision, clarity, and shipping
+real product interfaces.
+
 - **Analog Foundation:** shared primitives, tokens, motion, state, and quality
   gates.
 - **AURORA:** CRM, dashboard, workflow, table, queue, settings, billing, admin,
