@@ -1,5 +1,10 @@
 # Analog Design Standards
 
+[![License: Apache 2.0](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
+[![Homepage](https://img.shields.io/badge/homepage-analoghq.ai-black)](https://analoghq.ai)
+[![Skill Included](https://img.shields.io/badge/agent%20skill-included-7c3aed)](skills/analog-design-standards/SKILL.md)
+[![Docs Included](https://img.shields.io/badge/docs-foundation%20%2B%20AURORA%20%2B%20FROST-0f766e)](docs/foundation.md)
+
 Portable design standards for building polished, accessible, product-first apps
 with AI agents or by hand.
 
@@ -8,6 +13,61 @@ https://analoghq.ai.
 
 Portable standards for teams who care about precision, clarity, and shipping
 real product interfaces.
+
+## Start In 60 Seconds
+
+Choose the shortest path that matches your setup:
+
+### Any AI builder
+
+Paste [adapters/universal-prompt.md](adapters/universal-prompt.md) into your
+project instructions or system prompt.
+
+### Codex
+
+Install the skill:
+
+```bash
+mkdir -p "${CODEX_HOME:-$HOME/.codex}/skills"
+cp -R analog-design-standards/skills/analog-design-standards \
+  "${CODEX_HOME:-$HOME/.codex}/skills/"
+```
+
+Then prompt:
+
+```text
+Use $analog-design-standards to improve this dashboard with AURORA.
+```
+
+### Claude Code
+
+Install the project skill:
+
+```bash
+mkdir -p .claude/skills
+cp -R analog-design-standards/skills/analog-design-standards .claude/skills/
+```
+
+Then prompt:
+
+```text
+/analog-design-standards Refactor this Home screen using FROST.
+```
+
+### First Prompts
+
+```text
+Use $analog-design-standards to design a CRM pipeline dashboard with AURORA.
+```
+
+```text
+Use $analog-design-standards to design a Home screen and AI chat flow with FROST.
+```
+
+```text
+Use $analog-design-standards to audit this UI for Foundation, AURORA/FROST fit,
+state coverage, accessibility, responsive behavior, and AI action safety.
+```
 
 Analog Design Standards has three layers:
 
